@@ -1,0 +1,8 @@
+SINGLE_COURSE_DATA
+{c020-ja-a1-off}
+Японська
+C2
+Танака К.
+3200
+1
+
